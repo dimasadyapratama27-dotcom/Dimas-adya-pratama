@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Login - Blooming Flowers</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(rgba(255, 102, 102, 0.8), rgba(255, 153, 153, 0.8)),
+                url('bcgrnd login.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* BOX LOGIN */
+.login-container {
+    background: white;
+    width: 300px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    margin: 100px auto;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* FOTO PROFIL */
+.profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 4px solid #ff4d6d;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* INPUT */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 10px;
+    background: #ff4d6d;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e0435f;
+}
+
+h2 {
+    color: #ff4d6d;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <!-- FOTO PROFIL -->
+    <img src="Logo profil.jpeg" class="profile-img" id="previewFoto">
+
+    <h2>Login Blooming Flowers</h2>
+
+    <input type="text" id="user" placeholder="No. Telepon / Email" oninput="gantiFoto()">
+    <input type="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+</div>
+
+<script>
+// FOTO BERUBAH SESUAI INPUT USER
+function gantiFoto() {
+    let user = document.getElementById("user").value;
+    let foto = "https://i.pravatar.cc/150?u=" + user;
+
+    document.getElementById("previewFoto").src = foto;
+}
+
+function login() {
+    alert("Login berhasil");
+}
+</script>
+
+</body>
+</html>

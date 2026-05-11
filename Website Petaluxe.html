@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petaluxe</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts Elegan -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Cinzel:wght@600&display=swap" rel="stylesheet">
+
+  <style>
+    body { background-color: #ffffff; }
+    .jumbotron {
+      background: url('bg.jpeg') no-repeat center;
+      background-size: cover;
+      color: rgb(0, 0, 0);
+      padding: 300px 20px;
+      text-align: center;
+    }
+    .about-us {
+      background: url('about us.jpeg') no-repeat center;
+      background-size: cover;
+      color: rgb(254, 254, 254);
+      padding: 320px 20px;
+      text-align: center;
+    }
+    .brand-title {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+    .brand-subtitle {
+      font-family: 'Cinzel', serif;
+      font-weight: 600;
+      color: rgb(227, 56, 102); /* gold tone */
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-white bg-white">
+  <div class="container">
+    <img src="Logo profil.jpeg" alt="" class="rounded-circle m-2" height="50" width="50">
+    <a class="navbar-brand brand-title" href="#">Petaluxe</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#produk">Product</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about-us">About us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#kontak">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="login petaluxe.html">Log in</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Jumbotron -->
+<section class="jumbotron" id="home">
+  <div class="container">
+    <h1 class="brand-title">Welcome to Petaluxe</h1>
+    <p class="brand-subtitle">Discover the Art of Blooming Luxury</p>
+    <a href="#tentang-produk" class=" btn btn-light btn-lg">Our Collections</a>
+  </div>
+</section>
+
+<!-- Produk -->
+<div class="container mt-5" id="produk">
+  <h2 class="text-center mb-4 brand-title">Our Collections</h2>
+  <!-- Tab Menu -->
+  <ul class="nav nav-tabs justify-content-center" id="productTab" role="tablist">
+    <li class="nav-item" style="background-color: rgb(240, 117, 150);"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#buket">Bouquets</button></li>
+    <li class="nav-item" style="background-color: rgb(240, 117, 150);"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#satuan">Single Flowers</button></li>
+    <li class="nav-item" style="background-color: rgb(240, 117, 150);"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#cart">Cart</button></li>
+  </ul>
+
+  <!-- Tab Content -->
+  <div class="tab-content mt-4">
+    <!-- Buket -->
+    <div class="tab-pane fade show active" id="buket">
+      <h4>Wedding Recommendations</h4>
+      
+      <div class="card mb-3">
+        <div class="card-body">
+          <h5 class="card-title">White Rose Bouquet</h5>
+          <p class="card-text">Elegant for weddings.</p>
+          <h6 class="text-danger">Rp250</h6>
+          <select class="form-select mb-2" id="wrap1">
+            <option value="Red">Red</option>
+            <option value="White">White</option>
+            <option value="Gold">Gold</option>
+            <option value="Blue">Blue</option>
+            <option value="Black">Black</option>
+          </select>
+          <button class="btn btn-danger" onclick="addToCart('White Rose Bouquet',250,'buket-mawar.webp',document.getElementById('wrap1').value)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="row">
+        <!-- Tulip flower -->
+        <div class="col-md-4">
+          <div class="card mb-3">
+            <div class="ratio ratio-1x1">
+            <img src="Tulip Flower.jpg" class="card-img-top">
+          </div>
+            <div class="card-body">
+              <h5 class="card-title">Tulip Flower</h5>
+              <p class="card-text">Cheerful for birthdays.</p>
+              <h6 class="text-danger">Rp25</h6>
+              <button class="btn btn-danger" onclick="addToCart('Yellow Tulip',25,'tulip-kuning.webp')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Mawar Merah -->
+        <div class="col-md-4">
+          <div class="card mb-3">
+            <div class="ratio ratio-1x1">
+            <img src="mawar merah flower.jpg" class="card-img-top">
+          </div>
+            <div class="card-body">
+              <h5 class="card-title">Red Rose Flower</h5>
+              <p class="card-text">Classic symbol of love.</p>
+              <h6 class="text-danger">Rp30</h6>
+              <button class="btn btn-danger" onclick="addToCart('Red Rose',30,'mawar-merah.webp')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Sunflower -->
+        <div class="col-md-4">
+          <div class="card mb-3">
+            <div class="ratio ratio-1x1">
+            <img src="Sunflower.jpg" class="card-img-top">
+          </div>
+            <div class="card-body">
+              <h5 class="card-title">SunFlower</h5>
+              <p class="card-text">Cheerful for birthdays.</p>
+              <h6 class="text-danger">Rp25</h6>
+              <button class="btn btn-danger" onclick="addToCart('Yellow Tulip',25,'tulip-kuning.webp')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Peony flower -->
+        <div class="col-md-4">
+          <div class="card mb-3">
+            <div class="ratio ratio-1x1">
+            <img src="Peony Flower.jpg" class="card-img-top">
+          </div>
+            <div class="card-body">
+              <h5 class="card-title">Peony Flower</h5>
+              <p class="card-text">Classic symbol of love.</p>
+              <h6 class="text-danger">Rp30</h6>
+              <button class="btn btn-danger" onclick="addToCart('Red Rose',30,'mawar-merah.webp')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Gerbera flower -->
+        <div class="col-md-4">
+          <div class="card mb-3">
+            <div class="ratio ratio-1x1">
+            <img src="Gerbera flower.jpg" class="card-img-top">
+          </div>
+            <div class="card-body">
+              <h5 class="card-title">Gerbera Flower</h5>
+              <p class="card-text">Bright and joyful.</p>
+              <h6 class="text-danger">Rp20</h6>
+              <button class="btn btn-danger" onclick="addToCart('Sunflower',20,'sunflower.webp')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Baby breath flower -->
+        <div class="col-md-4">
+          <div class="card mb-3">
+            <div class="ratio ratio-1x1">
+            <img src="Baby breath flower.jpg" class="card-img-top">
+          </div>
+            <div class="card-body">
+              <h5 class="card-title">Baby Breath Flower</h5>
+              <p class="card-text">Exotic and elegant.</p>
+              <h6 class="text-danger">Rp40</h6>
+              <button class="btn btn-danger" onclick="addToCart('Orchid',40,'orchid.webp')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bunga Satuan -->
+    <div class="tab-pane fade" id="satuan">
+      <h4>Birthday Recommendations</h4>
+      <div class="row">
+        <!-- Tulipa flower -->
+        <div class="col-md-4">
+          <div class="card mb-3">
+            <div class="ratio ratio-1x1">
+            <img src="tulipa flower.jpeg" class="card-img-top">
+          </div>
+            <div class="card-body">
+              <h5 class="card-title">Tulipa flower</h5>
+              <p class="card-text">Cheerful for birthdays.</p>
+              <h6 class="text-danger">Rp25</h6>
+              <button class="btn btn-danger" onclick="addToCart('Yellow Tulip',25,'tulip-kuning.webp')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Lily flower -->
+        <div class="col-md-4">
+          <div class="card mb-3">
+            <div class="ratio ratio-1x1">
+            <img src="lili flower.jpeg" class="card-img-top">
+          </div>
+            <div class="card-body">
+              <h5 class="card-title">Lili flower</h5>
+              <p class="card-text">Elegant and pure.</p>
+              <h6 class="text-danger">Rp35</h6>
+              <button class="btn btn-danger" onclick="addToCart('White Lily',35,'lily-putih.webp')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Daisy flower -->
+        <div class="col-md-4">
+          <div class="card mb-3">
+            <div class="ratio ratio-1x1">
+            <img src="daisy flower.jpeg" class="card-img-top">
+          </div>
+            <div class="card-body">
+              <h5 class="card-title">Daisy flower</h5>
+              <p class="card-text">Bright and joyful.</p>
+              <h6 class="text-danger">Rp20</h6>
+              <button class="btn btn-danger" onclick="addToCart('Sunflower',20,'sunflower.webp')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Lotus flower -->
+        <div class="col-md-4">
+          <div class="card mb-3">
+            <div class="ratio ratio-1x1">
+            <img src="lotus flower.jpeg" class="card-img-top">
+          </div>
+            <div class="card-body">
+              <h5 class="card-title">Lotus flower</h5>
+              <p class="card-text">Exotic and elegant.</p>
+              <h6 class="text-danger">Rp40</h6>
+              <button class="btn btn-danger" onclick="addToCart('Orchid',40,'orchid.webp')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Hebras flower -->
+        <div class="col-md-4">
+          <div class="card mb-3">
+            <div class="ratio ratio-1x1">
+            <img src="hebras flower.png" class="card-img-top">
+          </div>
+            <div class="card-body">
+              <h5 class="card-title">Hebras Flower</h5>
+              <p class="card-text">Cheerful for birthdays.</p>
+              <h6 class="text-danger">Rp25</h6>
+              <button class="btn btn-danger" onclick="addToCart('Yellow Tulip',25,'tulip-kuning.webp')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Carnation Flower -->
+        <div class="col-md-4">
+          <div class="card mb-3">
+            <div class="ratio ratio-1x1">
+            <img src="carnation flower.jpeg" class="card-img-top">
+          </div>
+            <div class="card-body">
+              <h5 class="card-title">Carnation Flower</h5>
+              <p class="card-text">Elegant and pure.</p>
+              <h6 class="text-danger">Rp35</h6>
+              <button class="btn btn-danger" onclick="addToCart('White Lily',35,'lily-putih.webp')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+   
+    <!-- Keranjang -->
+    <div class="tab-pane fade" id="cart">
+      <h4>Shopping Cart</h4>
+      <div id="cartItems"></div>
+      <div class="text-end mt-3">
+        <h5 id="cartTotal">Total: Rp0</h5>
+        <button class="btn btn-success">Checkout</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Notifikasi -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div id="cartToast" class="toast align-items-center text-bg-success border-0" role="alert">
+    <div class="d-flex">
+      <div class="toast-body">Product added to cart!</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+    <!-- Tentang Produk Kami -->
+     <div class="tab-content">
+      <section class="bg-light" id="about-us">
+      <h2 class="text-center mb-6 brand-title">About Petaluxe</h2>
+        <div class="about-us">
+        </div>
+        <div class="text-center">
+        <a href="#produk" class="btn btn-danger mt-3">See Products</a>
+      </section>
+      </div>
+<!-- Footer -->
+<footer class="text-white text-center mt-5 p-3" style="background-color: rgb(231, 71, 71);" id="kontak">
+  <p>© 2026 Petaluxe | Crafted Elegance in Every Bloom</p>
+  <a href="" class="text-light mt-5"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-whatsapp" viewBox="0 0 16 16">
+  <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+</svg></a>
+<a href="" class="text-light mt-5"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+</svg></a>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  let cart = [];
+  function addToCart(name, price, img, wrap=null) {
+    cart.push({name, price, img, qty: 1, wrap});
+    renderCart();
+    showToast();
+  }
+  function renderCart() {
+    const cartContainer = document.getElementById('cartItems');
+    cartContainer.innerHTML = '';
+    let total = 0;
+    cart.forEach((item, index) => {
+      total += item.price * item.qty;
+      cartContainer.innerHTML += `
+        <div class="card mb-3">
+          <div class="card-body d-flex justify-content-between align-items-center">
+            <div>
+              <h5 class="card-title">${item.name}</h5>
+              <p class="card-text">Rp${item.price} ${item.wrap ? '(Wrap: '+item.wrap+')' : ''}</p>
+            </div>
+            <div class="d-flex align-items-center">
+              <input type="number" min="1" value="${item.qty}" onchange="updateQty(${index}, this.value)" class="form-control me-2" style="width:70px;">
+              <button class="btn btn-sm btn-outline-danger" onclick="removeItem(${index})">Remove</button>
+            </div>
+          </div>
+        </div>`;
+    });
+    document.getElementById('cartTotal').textContent = `Total: Rp${total}`;
+  }
+  function updateQty(index, newQty) {
+    cart[index].qty = parseInt(newQty);
+    renderCart();
+  }
+  function removeItem(index) {
+    cart.splice(index,1);
+    renderCart();
+  }
+  function showToast() {
+    const toastEl = document.getElementById('cartToast');
+    const toast = new bootstrap.Toast(toastEl);
+    toast.show();
+  }
+</script>
+</body>
+</html>
